@@ -1,3 +1,5 @@
+# Dion Mustafa 9/24 D
+
 # Detekcija feromagnetnih čestica na mikroskopskim slikama
 
 Rješenje koristi isključivo klasičnu obradu slike (OpenCV + NumPy). Nema modela mašinskog učenja.
